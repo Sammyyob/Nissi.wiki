@@ -1,7 +1,7 @@
 # Charaktere
 Die Charaktere sind, wenn möglich, nach ihrer Bedeutung gelistet.
 Sie sind allesamt NPCs und spielen früher oder später eine Bedeutung in Nissis Leben.
-Welche Taten und Begebenheiten ihr (un-)bekannt sind, wird aber nur in speziellen Fällen erwähnt.\
+Welche Taten und Begebenheiten ihr (un-)bekannt sind, wird aber nur in speziellen Fällen erwähnt.
 
 ## Nísílpey à Snafpìlfya
 Nissi - Hauptcharakter
